@@ -17,6 +17,6 @@ the password clue is right there, 7Z HIVEMIND where 7Z is a clue to the archive 
 
 The first password is:
 <details>
-<summary></summary>
+<summary>Click me for password</summary>
 THE HIVEMIND
 </details>
